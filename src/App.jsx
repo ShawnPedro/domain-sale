@@ -20,8 +20,6 @@ function App() {
       <Routes>
         <Route path='/' element={<Navigate to="/sale/domain-name=pigeonforgerealtor.com" replace />} />
         
-        <Route path='sale/domain-name=columbusrealestate.com' element={<ColumbusRealEstate />} />
-        <Route path='sale/domain-name=vegasphotographer.com' element={<LasVegasPhotography />} />
         <Route path='sale/domain-name=nyphotography.com' element={<NyPhotography />} />
         <Route path='sale/domain-name=pigeonforgerealtor.com' element={<PigeonForgeRealtor />} />
         <Route path='checkout' element={<Checkout />} />
