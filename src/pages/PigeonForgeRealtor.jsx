@@ -7,7 +7,7 @@ function PigeonForgeRealtor() {
   return (
     <HomeSection 
             domainName="PigeonForgeRealtor.com"
-            price={11.99}
+            price={7.99}
             checkoutUrl="/checkout"
         />
   )
